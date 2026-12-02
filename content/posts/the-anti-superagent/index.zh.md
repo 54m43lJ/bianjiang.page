@@ -45,9 +45,9 @@ summary: "在 DeepSeek 发布 dsh-superagent 框架后，我本来非常兴奋�
 - 人类大脑本能地更喜欢体力劳动而不是脑力劳动。证据：无脑刷手机。
 - 工业界已经完成了从瀑布式到**敏捷**的转变。可以很有把握地说，在制造任何东西的过程中，敏捷客观上优于现有一切流程，例外极少。
 
-{{< figure src="quadrant-smooth.svg" alt="体力劳动的认知负荷曲线" caption="体力劳动：认知负荷随时间保持平稳。" >}}
+{{< figure src="quadrant-smooth.svg" alt="体力劳动的认知负荷曲线" title="体力劳动期间" caption="认知负荷随时间保持平稳。" >}}
 
-{{< figure src="quadrant-peaks.svg" alt="脑力劳动的认知负荷曲线" caption="脑力劳动：认知负荷呈高峰，间隔期接近零。" >}}
+{{< figure src="quadrant-peaks.svg" alt="脑力劳动的认知负荷曲线" title="脑力劳动期间" caption="认知负荷呈高峰，间隔期接近零。" >}}
 
 因此，要让 AI 真正发挥作用，唯一的办法是：
 

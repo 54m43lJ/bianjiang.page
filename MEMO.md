@@ -8,7 +8,7 @@
 - **PaperMod v8.0-152**（git submodule，主题代码不复制进仓库）
 - **GitHub Actions + GitHub Pages**（自动构建与部署）
 - **Hugo 原生多语言**（中文 / 英文，无第三方 i18n 依赖）
-- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 约 85 行（头部、背景与图片）
+- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 约 95 行（头部、背景与图片）
 
 ## 本地预览
 
@@ -68,7 +68,7 @@ summary: "文章摘要"
 
 正文。
 
-{{< figure src="image.webp" alt="图片说明" caption="图注" >}}
+{{< figure src="image.webp" alt="图片说明" title="图片小标题" caption="图注" >}}
 ```
 
 正文图片默认最大宽度 560px，不会铺满整页。

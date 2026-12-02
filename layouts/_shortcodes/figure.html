@@ -6,9 +6,14 @@
 {{- else -}}
   {{- $url = $src | relURL -}}
 {{- end -}}
+{{- $title := .Get "title" -}}
+{{- $caption := .Get "caption" -}}
 <figure class="post-figure">
   <img src="{{ $url }}" alt="{{ .Get "alt" | default "" }}" loading="lazy" decoding="async">
-  {{- with .Get "caption" }}
-  <figcaption>{{ . }}</figcaption>
+  {{- if or $title $caption }}
+  <figcaption>
+    {{- with $title }}<span class="figure-title">{{ . }}</span>{{ end }}
+    {{- with $caption }}<span class="figure-caption">{{ . }}</span>{{ end }}
+  </figcaption>
   {{- end }}
 </figure>

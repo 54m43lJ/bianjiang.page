@@ -46,9 +46,9 @@ Let me lay down the premises first:
 - Instictively, human brain always prefers the manual labor over intellectual work. proof: doomscrolling.
 - The industrial world has already went through a transformation from Waterfall to **Agile**. It is very safe to say, that during the production of anything, Agile is objectively better than any other existing processes, very few exceptions apply.
 
-{{< figure src="quadrant-smooth.svg" alt="Manual labor cognitive load over time" caption="Manual labor: steady cognitive load over time." >}}
+{{< figure src="quadrant-smooth.svg" alt="Manual labor cognitive load over time" title="During manual labor" caption="Cognitive load stays steady over time." >}}
 
-{{< figure src="quadrant-peaks.svg" alt="Intellectual work cognitive load over time" caption="Intellectual work: tall peaks with zero load in between." >}}
+{{< figure src="quadrant-peaks.svg" alt="Intellectual work cognitive load over time" title="During intellectual work" caption="Cognitive load forms tall peaks with zero load in between." >}}
 
 Thus, the only way to make AI work is:
 
