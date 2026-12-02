@@ -58,11 +58,15 @@ Thus, the only way to make AI work is:
 1. Smooth out the peaks
 2. Be agile and iterate quickly
 
-Sadly, I am only proposing a new philosophy. I have no idea what the final agent will look like. That is up to you and rest of the world to figure out. For now, I only urge you to try it out and feel the difference when working on your next project:
+In practice, I use a methodology like this when developing:
 
+- Define a documentation standard. Documentation locks in completed work and prevents regressions in future development.
+- Focus on the core feature and ship an MVP as the starting point. Keep requirements minimal: skip the GUI if you can, avoid complex branches and fallbacks if you can, and just get the critical path working.
+- Proactively surface new ideas and bugs. Collect them in a list and feed them to the agent as a queue.
+- Don't waste time on a single requirement (I recommend no more than five rounds of conversation). If a requirement is taking too long, the problem is 100% with the requirement itself. Either break it down and redo it, or put the improvement or fix back into the queue as a new requirement.
 - Stop spec-driven development. Code comes first, spec comes later. Specs are just "memory" for your agents and occasional peer-review.
-- Never leave the agent running for too long. Constantly feed the agent with incremental ideas and user feedbacks.
-- Fragment your time. Take frequent quick breaks, remove as much mental drain as possible.
+
+Sadly, I am only proposing a new philosophy. I have no idea what the final agent will look like. That is up to you and rest of the world to figure out. For now, I only urge you to try it out and feel the difference when working on your next project.
 
 Alternatively, check out some of my pet projects: [LycheePlayer](https://github.com/54m43lJ/LycheePlayer) [voime](https://github.com/54m43lJ/voime) [BreadKnife](https://github.com/54m43lJ/BreadKnife). You can even see how my methodology has evolved over time, if you want to trace how I came to these conclusions.
 
