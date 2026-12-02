@@ -1,6 +1,6 @@
 ---
 title: "CV"
-description: "A one-page CV."
+description: ""
 layout: single
 aliases: ["/cv/"]
 hideMeta: true
@@ -12,40 +12,30 @@ ShowShareButtons: false
 
 ## Profile
 
-Write two or three sentences here: who you are, what you do, and what you focus on.
+Technical delivery and in-service support specialist with 2.5 years at Airbus China, owning the local Splunk platform and serving as regional focal point for four cyber security products. Built a China vulnerability programme that cut MTTR by 47% and keeps active vulnerabilities below 6%. In my own time, I developed an AI-powered development methodology that now supports document review, vulnerability triage, and non-coder tooling.
 
 ## Experience
 
-### Job title · Company
+### Information Security Technical Specialist · Airbus (China) Enterprise Management & Services Co., Ltd.
 
-2024.01 – Present
+06/2024 – Present
+*06/2024–08/2024 via Bassetti China as Cyber Security Specialist; direct hire since 09/2024*
 
-- Describe a key responsibility or achievement.
-- Describe a key responsibility or achievement.
+- Own the local Splunk platform and act as China focal point for McAfee, SOC, CSPM, and device compliance.
+- Led the Splunk 9.2 to 9.3 upgrade and built the acceptance baseline for a supplier-run cutover.
+- Built the China vulnerability management programme, cutting MTTR by 47% and keeping active vulnerabilities below 6%.
+- Turned individual know-how into SOPs and a shared knowledge base, and trained the operations team on locally deployed security tools.
+- Supported Part-IS and ISO 27001 audits and IAM compliance review.
+- Built AI tooling to assist architecture document review.
 
-### Job title · Company
-
-2022.01 – 2023.12
-
-- Describe a key responsibility or achievement.
 
 ## Education
 
-### School · Major
+### University of Pittsburgh · B.S. Computer Science
 
-2018.09 – 2022.06
+08/2015 – 12/2023
 
-## Skills
+## Certifications
 
-- Languages:
-- Tools:
-- Domains:
+CompTIA Security+ · 01/2024
 
-## Selected Projects
-
-- [Sample project]({{< relref "/projects/sample-project" >}}): one sentence about the project.
-
-## Contact
-
-- Email: you@example.com
-- GitHub: <https://github.com/54m43lJ>
