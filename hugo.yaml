@@ -1,0 +1,90 @@
+baseURL: "https://54m43lj.github.io/bianjiang.page/"
+title: "你的名字"
+theme: "PaperMod"
+
+locale: "zh-CN"
+defaultContentLanguage: "zh"
+hasCJKLanguage: true
+
+enableRobotsTXT: true
+enableEmoji: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+# 首页“最新文章”使用的 section
+mainsections: ["posts"]
+
+pagination:
+  pagerSize: 10
+  disableAliases: true
+
+taxonomies:
+  tag: tags
+
+minify:
+  disableXML: true
+
+menu:
+  main:
+    - identifier: cv
+      name: "CV"
+      url: "cv"
+      weight: 10
+    - identifier: projects
+      name: "项目"
+      url: "projects"
+      weight: 20
+    - identifier: posts
+      name: "博客"
+      url: "posts"
+      weight: 30
+
+params:
+  env: "production"
+  title: "你的名字"
+  description: "个人简历、项目与博客。"
+  author: "你的名字"
+
+  defaultTheme: "auto"
+  disableLangToggle: true
+  ShowReadingTime: true
+  ShowWordCount: false
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowRssButtonInSectionTermList: true
+  ShowToc: false
+  UseHugoToc: true
+
+  # 首页个人介绍（PaperMod 的 Profile 模式）
+  profileMode:
+    enabled: true
+    title: "你的名字"
+    subtitle: "个人简历 · 项目 · 博客"
+    buttons:
+      - name: "CV"
+        url: "cv/"
+      - name: "项目"
+        url: "projects/"
+      - name: "博客"
+        url: "posts/"
+
+  socialIcons:
+    - name: "github"
+      title: "GitHub"
+      url: "https://github.com/54m43lJ"
+    - name: "email"
+      title: "Email"
+      url: "mailto:you@example.com"
+
+  assets:
+    disableHLJS: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
