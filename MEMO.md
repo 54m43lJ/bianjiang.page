@@ -24,9 +24,9 @@ hugo server
 
 ## 调试模式
 
-`hugo server` 默认使用 development 环境并加载 `config/development/hugo.yaml`，其中把 `baseURL` 设为 `http://localhost:1313/bianjiang.page/`。因此调试时导航、语言切换、canonical 等链接都指向本机，不会跳到线上。
+`hugo server` 默认使用 development 环境并加载 `config/development/hugo.yaml`，其中把 `baseURL` 设为 `http://localhost:1313/bianjiang.page/`，并把输出目录设为 `public-dev/`。因此调试时导航、语言切换、canonical 等链接都指向本机，而且不会被生产构建的 `public/` 覆盖。
 
-生产构建 `hugo` 使用 `config/_default/hugo.yaml` 中的线上地址。如果本地端口不是 1313，修改 `config/development/hugo.yaml` 即可。
+生产构建 `hugo` 使用 `config/_default/hugo.yaml` 中的线上地址和 `public/`。如果本地端口不是 1313，修改 `config/development/hugo.yaml` 即可。
 
 ## 修改内容
 

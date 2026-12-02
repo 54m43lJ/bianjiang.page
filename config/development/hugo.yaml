@@ -1,2 +1,4 @@
 # 调试环境（hugo server 默认使用）：导航和绝对链接走本机
 baseURL: "http://localhost:1313/bianjiang.page/"
+# 与生产构建的 public/ 隔离，避免互相覆盖
+publishDir: "public-dev"
