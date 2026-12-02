@@ -24,9 +24,10 @@
   padding: 0 0.4rem;
 }
 
-/* 站名保持大字号 */
+/* 站名保持大字号；宽度取中英文较长者，避免切换时挤动右侧图标 */
 .logo > a {
   font-size: 30px;
+  min-width: 9.5rem;
 }
 
 /* 导航比站名小，但仍大于社交/切换按钮 */
@@ -41,6 +42,26 @@
   height: 16px;
 }
 
+/* 语言按钮宽度固定，避免 English / 中文 切换时移动 */
 .lang-menu a {
   font-size: 16px;
+  min-width: 4.5rem;
+  justify-content: center;
+}
+
+/* 导航项宽度固定，中英文切换时不左右移动 */
+#menu li {
+  justify-content: center;
+}
+
+#menu .menu-cv {
+  min-width: 2.5rem;
+}
+
+#menu .menu-projects {
+  min-width: 4.5rem;
+}
+
+#menu .menu-posts {
+  min-width: 3rem;
 }
