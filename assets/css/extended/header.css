@@ -20,12 +20,19 @@
   padding: 0;
 }
 
-.logo .social-icons a svg {
-  width: 18px;
-  height: 18px;
+/* 站名与导航同字号 */
+.logo > a,
+.menu a {
+  font-size: 26px;
 }
 
-/* 社交链接已移到头部，隐藏首页 Profile 内的同一组链接 */
-.profile .social-icons {
-  display: none;
+/* 社交与切换按钮保持小尺寸 */
+.logo .social-icons a svg,
+#theme-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+.lang-menu a {
+  font-size: 16px;
 }

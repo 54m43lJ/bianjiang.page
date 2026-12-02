@@ -35,7 +35,7 @@ languages:
       main:
         - identifier: cv
           name: "CV"
-          url: "cv"
+          url: ""
           weight: 10
         - identifier: projects
           name: "项目"
@@ -49,17 +49,6 @@ languages:
       title: "边江"
       description: "个人简历、项目与博客。"
       author: "边江"
-      profileMode:
-        enabled: true
-        title: "边江"
-        subtitle: "个人简历 · 项目 · 博客"
-        buttons:
-          - name: "CV"
-            url: "cv/"
-          - name: "项目"
-            url: "projects/"
-          - name: "博客"
-            url: "posts/"
 
   en:
     label: "English"
@@ -70,7 +59,7 @@ languages:
       main:
         - identifier: cv
           name: "CV"
-          url: "cv"
+          url: ""
           weight: 10
         - identifier: projects
           name: "Projects"
@@ -84,17 +73,6 @@ languages:
       title: "Bian Jiang"
       description: "A personal website with CV, projects, and blog posts."
       author: "Bian Jiang"
-      profileMode:
-        enabled: true
-        title: "Bian Jiang"
-        subtitle: "CV · Projects · Blog"
-        buttons:
-          - name: "CV"
-            url: "cv/"
-          - name: "Projects"
-            url: "projects/"
-          - name: "Blog"
-            url: "posts/"
 
 params:
   env: "production"

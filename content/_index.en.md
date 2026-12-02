@@ -1,6 +1,8 @@
 ---
 title: "CV"
 description: "A one-page CV."
+layout: single
+aliases: ["/cv/"]
 hideMeta: true
 ShowToc: false
 ShowBreadCrumbs: false

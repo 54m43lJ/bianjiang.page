@@ -1,6 +1,8 @@
 ---
 title: "CV"
 description: "一页式个人简历。"
+layout: single
+aliases: ["/cv/"]
 hideMeta: true
 ShowToc: false
 ShowBreadCrumbs: false

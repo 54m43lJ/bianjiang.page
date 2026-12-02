@@ -61,9 +61,15 @@
             {{- $page_url := .Permalink | absLangURL }}
             <ul id="menu" class="menu">
                 {{- range site.Menus.main }}
-                {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL)) | absLangURL }}
+                {{- $menu_href := .URL }}
+                {{- if eq $menu_href "" }}
+                    {{- $menu_href = "" | absLangURL }}
+                {{- else }}
+                    {{- $menu_href = (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL)) | absLangURL }}
+                {{- end }}
+                {{- $menu_item_url := $menu_href }}
                 <li>
-                    <a href="{{ .URL | absLangURL }}" title="{{ .Title | default .Name }}">
+                    <a href="{{ $menu_href }}" title="{{ .Title | default .Name }}">
                         <span {{- if eq $menu_item_url $page_url }} class="active" {{- end }}>
                             {{- .Pre }}{{- .Name -}}{{ .Post -}}
                         </span>
