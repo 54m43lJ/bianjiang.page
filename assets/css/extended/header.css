@@ -13,23 +13,21 @@
 .logo .social-icons {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.4rem;
 }
 
 .logo .social-icons a {
-  padding: 0;
+  padding: 0 0.4rem;
 }
 
-/* 站名与导航同字号 */
-.logo > a,
-.menu a {
+/* 站名保持大字号 */
+.logo > a {
   font-size: 26px;
 }
 
-.logo > a {
-  text-decoration: underline;
-  text-underline-offset: 0.3rem;
-  text-decoration-thickness: 2px;
+/* 导航比站名小，但仍大于社交/切换按钮 */
+.menu a {
+  font-size: 20px;
 }
 
 /* 社交与切换按钮保持小尺寸 */
