@@ -1,0 +1,31 @@
+/* 头部布局：站名与社交链接在左，主题/语言与导航在右 */
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.header-right {
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.logo .social-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.logo .social-icons a {
+  padding: 0;
+}
+
+.logo .social-icons a svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* 社交链接已移到头部，隐藏首页 Profile 内的同一组链接 */
+.profile .social-icons {
+  display: none;
+}

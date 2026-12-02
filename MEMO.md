@@ -8,7 +8,7 @@
 - **PaperMod v8.0-152**（git submodule，主题代码不复制进仓库）
 - **GitHub Actions + GitHub Pages**（自动构建与部署）
 - **Hugo 原生多语言**（中文 / 英文，无第三方 i18n 依赖）
-- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 仅 4 行（隐藏语言分隔符）
+- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 约 30 行（头部布局与图标尺寸）
 
 ## 本地预览
 
@@ -17,7 +17,7 @@
 ```bash
 git clone --recurse-submodules git@github.com:54m43lJ/bianjiang.page.git
 cd bianjiang.page
-hugo server
+hugo server --baseURL http://localhost:1313/bianjiang.page/
 ```
 
 打开 <http://localhost:1313/bianjiang.page/>。
@@ -27,6 +27,7 @@ hugo server
 | 内容 | 位置 |
 | --- | --- |
 | 站点名称、菜单、首页介绍、社交链接、语言 | `hugo.yaml` |
+| 顶部导航布局 | `layouts/_partials/header.html` |
 | CV | `content/cv.zh.md` / `content/cv.en.md` |
 | 项目 | `content/projects/*.zh.md` / `*.en.md` |
 | 博客文章 | `content/posts/*.zh.md` / `*.en.md` |
