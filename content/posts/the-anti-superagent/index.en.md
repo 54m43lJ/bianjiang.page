@@ -28,7 +28,7 @@ Then, to make things worse, I can confidently tell you that AI can never be trus
 
 1. LLM is, by definition, a probability machine. Therefore, no matter how slim the chance of failure, you will win (or lose) the lottery eventually and fail. Even worse, this failure is **unpredictable**, it's impossible to anticipate when or what will fail. If you still feel confused, you can research **Markov Chain** by yourself, then have someone explain this meme to you:
 
-   {{< figure src="meme.webp" alt="Normal people versus mathematicians meme about independent events" caption="Normal people vs. mathematicians: past outcomes don’t change the odds of independent events." >}}
+   {{< figure src="meme.webp" alt="Normal people versus mathematicians meme about independent events" >}}
 
 2. AI will never be able to be accountable for its outputs. I'm not going to explain why. If you want to argue, tell it to the lawyers at your door when the app you shipped was hacked and leaked the credit card info of every user.
 
@@ -45,9 +45,9 @@ Let me lay down the premises first:
 - Work can be divided into 2 types: manual labor and intellectual work.
 - If we model the two types in terms of congnitive load over time, manual labor is a steady line, and intellectual work will be very tall peaks with zero load in between.
 
-  {{< figure src="quadrant-smooth.svg" alt="Manual labor cognitive load over time" title="During manual labor" caption="Cognitive load stays steady over time." >}}
+  {{< figure src="quadrant-smooth.svg" alt="Manual labor cognitive load over time" title="During manual labor" >}}
 
-  {{< figure src="quadrant-peaks.svg" alt="Intellectual work cognitive load over time" title="During intellectual work" caption="Cognitive load forms tall peaks with zero load in between." >}}
+  {{< figure src="quadrant-peaks.svg" alt="Intellectual work cognitive load over time" title="During intellectual work" >}}
 
 - Instictively, human brain always prefers the manual labor over intellectual work. proof: doomscrolling.
 - The industrial world has already went through a transformation from Waterfall to **Agile**. It is very safe to say, that during the production of anything, Agile is objectively better than any other existing processes, very few exceptions apply.
