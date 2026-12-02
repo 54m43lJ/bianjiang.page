@@ -11,6 +11,7 @@ enableEmoji: true
 buildDrafts: false
 buildFuture: false
 buildExpired: false
+disableKinds: ["taxonomy", "term", "rss"]
 
 # 首页“最新文章”使用的 section
 mainsections: ["posts"]
@@ -19,8 +20,7 @@ pagination:
   pagerSize: 10
   disableAliases: true
 
-taxonomies:
-  tag: tags
+taxonomies: {}
 
 minify:
   disableXML: true
@@ -85,7 +85,6 @@ params:
   ShowPostNavLinks: true
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
-  ShowRssButtonInSectionTermList: true
   ShowToc: false
   UseHugoToc: true
 

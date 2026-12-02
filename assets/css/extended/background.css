@@ -6,3 +6,8 @@ body {
 [data-theme="dark"] body {
   background: var(--theme);
 }
+
+/* 标签功能已移除，隐藏文章底部的标签容器 */
+.post-tags {
+  display: none;
+}

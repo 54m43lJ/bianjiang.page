@@ -54,7 +54,6 @@ hugo server
 title: "文章标题"
 date: 2026-12-02
 summary: "文章摘要"
-tags: ["标签"]
 ---
 
 正文。
