@@ -8,7 +8,7 @@
 - **PaperMod v8.0-152**（git submodule，主题代码不复制进仓库）
 - **GitHub Actions + GitHub Pages**（自动构建与部署）
 - **Hugo 原生多语言**（中文 / 英文，无第三方 i18n 依赖）
-- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 约 45 行（头部布局与字号）
+- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 约 50 行（头部布局、字号与背景）
 
 ## 本地预览
 

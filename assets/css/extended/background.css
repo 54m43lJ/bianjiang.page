@@ -1,0 +1,8 @@
+/* 单页 Markdown 与列表页使用同一种背景色 */
+body {
+  background: var(--code-bg);
+}
+
+[data-theme="dark"] body {
+  background: var(--theme);
+}
