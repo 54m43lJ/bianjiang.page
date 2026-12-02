@@ -17,16 +17,22 @@
 ```bash
 git clone --recurse-submodules git@github.com:54m43lJ/bianjiang.page.git
 cd bianjiang.page
-hugo server --baseURL http://localhost:1313/bianjiang.page/
+hugo server
 ```
 
 打开 <http://localhost:1313/bianjiang.page/>。
+
+## 调试模式
+
+`hugo server` 默认使用 development 环境并加载 `config/development/hugo.yaml`，其中把 `baseURL` 设为 `http://localhost:1313/bianjiang.page/`。因此调试时导航、语言切换、canonical 等链接都指向本机，不会跳到线上。
+
+生产构建 `hugo` 使用 `config/_default/hugo.yaml` 中的线上地址。如果本地端口不是 1313，修改 `config/development/hugo.yaml` 即可。
 
 ## 修改内容
 
 | 内容 | 位置 |
 | --- | --- |
-| 站点名称、菜单、社交链接、语言 | `hugo.yaml` |
+| 站点名称、菜单、社交链接、语言 | `config/_default/hugo.yaml` |
 | 顶部导航布局 | `layouts/_partials/header.html` |
 | CV（首页） | `content/_index.zh.md` / `content/_index.en.md` |
 | 项目 | `content/projects/*.zh.md` / `*.en.md` |
@@ -39,7 +45,7 @@ hugo server --baseURL http://localhost:1313/bianjiang.page/
 - 每个页面用同名文件成对维护，例如 `_index.zh.md` 与 `_index.en.md`；Hugo 会自动把它们识别为同一页面的翻译。
 - 新增文章时同时创建 `.zh.md` 和 `.en.md`；如果暂时没有译文，语言按钮会回退到对方语言首页。
 - 顶部语言按钮由 PaperMod 生成；`layouts/_partials/extend_footer.html` 会让它跳到当前页面的对应译文。
-- 菜单和站点标题在 `hugo.yaml` 的 `languages` 下配置；界面文案使用主题自带的 `zh.yaml` / `en.yaml`。
+- 菜单和站点标题在 `config/_default/hugo.yaml` 的 `languages` 下配置；界面文案使用主题自带的 `zh.yaml` / `en.yaml`。
 
 新建文章时，在 `content/posts/` 下添加 Markdown 文件（建议同时创建 `.zh.md` 和 `.en.md`），例如 `example.zh.md`：
 
