@@ -1,0 +1,11 @@
+{{- if hugo.IsMultilingual }}
+<script>
+  (() => {
+    const current = document.documentElement.lang;
+    const alternate = [...document.querySelectorAll('link[rel="alternate"][hreflang]')]
+      .find((link) => link.hreflang !== current);
+    const toggle = document.querySelector('.lang-menu a');
+    if (alternate && toggle) toggle.href = alternate.href;
+  })();
+</script>
+{{- end }}

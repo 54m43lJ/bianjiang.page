@@ -1,9 +1,9 @@
 baseURL: "https://54m43lj.github.io/bianjiang.page/"
-title: "Bian Jiang 边江"
+title: "边江"
 theme: "PaperMod"
 
-locale: "zh-CN"
 defaultContentLanguage: "zh"
+defaultContentLanguageInSubdir: false
 hasCJKLanguage: true
 
 enableRobotsTXT: true
@@ -25,29 +25,82 @@ taxonomies:
 minify:
   disableXML: true
 
-menu:
-  main:
-    - identifier: cv
-      name: "CV"
-      url: "cv"
-      weight: 10
-    - identifier: projects
-      name: "项目"
-      url: "projects"
-      weight: 20
-    - identifier: posts
-      name: "博客"
-      url: "posts"
-      weight: 30
+languages:
+  zh:
+    label: "中文"
+    weight: 1
+    locale: "zh-CN"
+    title: "边江"
+    menu:
+      main:
+        - identifier: cv
+          name: "CV"
+          url: "cv"
+          weight: 10
+        - identifier: projects
+          name: "项目"
+          url: "projects"
+          weight: 20
+        - identifier: posts
+          name: "博客"
+          url: "posts"
+          weight: 30
+    params:
+      title: "边江"
+      description: "个人简历、项目与博客。"
+      author: "边江"
+      profileMode:
+        enabled: true
+        title: "边江"
+        subtitle: "个人简历 · 项目 · 博客"
+        buttons:
+          - name: "CV"
+            url: "cv/"
+          - name: "项目"
+            url: "projects/"
+          - name: "博客"
+            url: "posts/"
+
+  en:
+    label: "English"
+    weight: 2
+    locale: "en-US"
+    title: "Bian Jiang"
+    menu:
+      main:
+        - identifier: cv
+          name: "CV"
+          url: "cv"
+          weight: 10
+        - identifier: projects
+          name: "Projects"
+          url: "projects"
+          weight: 20
+        - identifier: posts
+          name: "Blog"
+          url: "posts"
+          weight: 30
+    params:
+      title: "Bian Jiang"
+      description: "A personal website with CV, projects, and blog posts."
+      author: "Bian Jiang"
+      profileMode:
+        enabled: true
+        title: "Bian Jiang"
+        subtitle: "CV · Projects · Blog"
+        buttons:
+          - name: "CV"
+            url: "cv/"
+          - name: "Projects"
+            url: "projects/"
+          - name: "Blog"
+            url: "posts/"
 
 params:
   env: "production"
-  title: "你的名字"
-  description: "个人简历、项目与博客。"
-  author: "你的名字"
-
   defaultTheme: "auto"
-  disableLangToggle: true
+  disableLangToggle: false
+  displayFullLangName: true
   ShowReadingTime: true
   ShowWordCount: false
   ShowShareButtons: false
@@ -57,19 +110,6 @@ params:
   ShowRssButtonInSectionTermList: true
   ShowToc: false
   UseHugoToc: true
-
-  # 首页个人介绍（PaperMod 的 Profile 模式）
-  profileMode:
-    enabled: true
-    title: "你的名字"
-    subtitle: "个人简历 · 项目 · 博客"
-    buttons:
-      - name: "CV"
-        url: "cv/"
-      - name: "项目"
-        url: "projects/"
-      - name: "博客"
-        url: "posts/"
 
   socialIcons:
     - name: "github"
