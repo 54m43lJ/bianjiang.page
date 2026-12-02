@@ -1,15 +1,15 @@
 ---
 title: "The Anti-Superagent - Why AI Agents Will Never Be Useful"
 date: 2026-12-02
-summary: "After DeepSeek published their dsh-superagent framework, I was very excited for yet another breakthrough. But, something feels wrong in the back of my head. Finally, I've been able to pinpoint the source of my worries and share them with you. Despite what every major LLM company is trying to sell you, AI will never replace an entire human being. And if this echo chamber of a community sticks to this line of thinking, the world will inevitably hit a dead end and put this amazing technology to waste. Economy will plummet, people will revolt, and we will miss this one in a million years opportunity to evolve as species."
+summary: "After DeepSeek published their dsh-superagent framework, I was very excited for yet another major breakthrough. But, something feels wrong in the back of my head. Finally, I've been able to pinpoint the source of my worries and share them with you."
 ---
 
 
 ## The Superagent
 
-For those who are not familiar, I am talking about this publication by the DeepSeek team: [link](https://github.com/deepseek-ai/dsh-superagent-prototype)
+For those who are not familiar, I am talking about this prototype published by the DeepSeek team: [link](https://github.com/deepseek-ai/dsh-superagent-prototype)
 
-It is an assortment of documents with lengthy pages, so I recommend save reading it later in your free time. For the purpose of this blog, you only need to know their core philosophy:  
+It has an assortment of documents with lengthy pages, so I recommend save reading it later in your free time. For the purpose of this blog, you only need to know their core philosophy:  
 
 > **Take as little human attention as possible, and give as much value as possible.**
 
@@ -17,9 +17,9 @@ At face value it is a very attractive manifesto. Let AI do all the work, we huma
 
 ## The Reality
 
-But that's just wishful thinking. And I regret to inform you, whoever is reading this, that it's all downhill from there. 
+But that's just wishful thinking. And I regret to inform you, that it's all downhill from there. 
 
-To start off strong, you should know that AI coding is not *autonomous*, and may never be. What AI does is taking the easy part out of your work like a greedy gremlin, and leave all the challenges to you. Don't take my word for it; hear it from Simon Wilson, a seasoned developer, in this [podcast](https://www.youtube.com/watch?v=izuAcwXLDso) he did. And for those of you who don't have time, here's the TLDR: **AI can't just take entire workload off your shoulders. In reality, it just raised the threshold and made your job even more challenging.** In my opinion this problem will be inherent to any AI solution, and can never be solved, because anything built on LLMs are categorically limited to what the models are capable of. To be clear:
+To start off strong, you should know that AI coding is not *autonomous*, and may never be. What AI does is taking the easy part out of your work like a greedy goblin, and leave all the challenges to you. Don't take my word for it; hear it from Simon Wilson, a seasoned developer, in this [podcast](https://www.youtube.com/watch?v=izuAcwXLDso) he did. TL;DR: **AI can't just take entire workload off your shoulders. In reality, it just raised the threshold and made your job even more challenging.** In my opinion this problem will be inherent to any AI solution, and can never be solved, because anything built on LLMs are categorically limited to what the models are capable of. To be clear:
 
 - AI is a **tool**. And like any tool, it always replaces the easiest and the most tedious part of the job, and slowly makes its way up.
 - Healthy intellectual work requires **downtime** to recover. AI is doing the exact opposite: it eliminates the downtime between each thinking/decision-making. You feel "productive", but you really are just draining yourself dry quicker and paying the price later.
@@ -32,7 +32,7 @@ Then, to make things worse, I can confidently tell you that AI can never be trus
 
 2. AI will never be able to be accountable for its outputs. I'm not going to explain why. If you want to argue, tell it to the lawyers at your door when the app you shipped was hacked and leaked the credit card info of every user.
 
-In other words, in no foreseeable future will AI be able to produce anything by itself. And according to economy 101, value only arises from the product, not the other way around. Thus we can conclude that: **AI by itself has zero value**. Q.E.D.
+In other words, in no foreseeable future will AI be able to produce anything by itself. And according to economy 101, value only arises from the product, not the other way around. Thus we can conclude that: **AI by itself has zero value**.
 
 Finally, understand that "coding is solved" is just a cunning marketing scheme mean to misdirect your attention. Even before AI code was this big, it is well known that maybe 20% of a developer's time is spent on coding on a good day. The bottleneck had always been lying elsewhere. The alignment meetings, the testing and refactoring, the prototyping and feasibility studies, they are the ones that could use some AI, instead of mere *coding*. And the word "coding" here can be replaced with any productive work. During collaborations, it is always *communication* and *coordination* that slows the process down, not actual *working*. In other words: we have solved nothing.
 
@@ -64,6 +64,8 @@ Sadly, I am only proposing a new philosophy. I have no idea what the final agent
 - Never leave the agent running for too long. Constantly feed the agent with incremental ideas and user feedbacks.
 - Fragment your time. Take frequent quick breaks, remove as much mental drain as possible.
 
+Alternatively, check out some of my pet projects: [LycheePlayer](https://github.com/54m43lJ/LycheePlayer) [voime](https://github.com/54m43lJ/voime) [BreadKnife](https://github.com/54m43lJ/BreadKnife). You can even see how my methodology has evolved over time, if you want to trace how I came to these conclusions.
+
 ## Epilogue
 
-Just as a illustration to the naivete of the average user, I saw the other day someone claiming "AI will soon be able to replace workers on the assembly line and entry level jobs will be no more!" because OpenAI used their model on some robots. In all fairness, I think the fault lies not with the poor laymen, but the AI "gurus" trying to advertise LLM as this omnipotent sentient being better and faster than human in every way. I deeply *despise* these marketing tactics. Hate me all you want, but if I have any say, we should make marketing illegal and put all of the *marketing* people out of work. And that includes all these big CEOs making big claims and pretty lies on stage too, don't think you're immune because your title doesn't have the word *marketing* in it.
+Just as a illustration to the naivete of the average user, I saw the other day someone claiming "AI will soon be able to replace workers on the assembly line and entry level jobs will be no more!" because OpenAI used their model on some robots. In all fairness, I think the fault lies not with the poor laymen, but the AI "gurus" trying to advertise LLM as this omnipotent sentient being better and faster than human in every way. I deeply *despise* these marketing tactics. Hate me all you want, but if I have any say, we should make marketing illegal and put all of the marketing people out of work. And that includes all these big CEOs making big claims and pretty lies on stage too, don't think you're immune because your title doesn't have the word *marketing* in it.
