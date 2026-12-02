@@ -1,0 +1,36 @@
+{{- define "main" }}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <div class="post-description">{{ . | markdownify }}</div>
+  {{- end }}
+</header>
+
+{{- with .Content }}
+<div class="post-content md-content">
+  {{ . }}
+</div>
+{{- end }}
+
+{{- with .Pages.ByWeight }}
+<ul class="project-list">
+  {{- range . }}
+  {{- $page := . }}
+  <li class="project-item">
+    <h2 class="project-title">
+      {{- with .Params.link }}
+      <a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ $page.Title }}<span class="project-link-mark" aria-hidden="true">↗</span></a>
+      {{- else }}
+      {{ $page.Title }}
+      {{- end }}
+    </h2>
+    {{- with .Params.summary }}
+    <p class="project-summary">{{ . }}</p>
+    {{- end }}
+  </li>
+  {{- end }}
+</ul>
+{{- end }}
+
+{{- end }}

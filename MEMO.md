@@ -38,6 +38,13 @@ hugo server
 | 项目 | `content/projects/*.zh.md` / `*.en.md` |
 | 博客文章 | `content/posts/<slug>/index.zh.md` / `index.en.md` |
 
+## 项目页
+
+- 项目页是平铺列表，不生成项目详情页。
+- 每个项目用一对 `content/projects/<name>.zh.md` / `.en.md` 维护，front matter 填写 `title`、`summary`、`link` 和 `weight`。
+- 列表由 `layouts/projects/section.html` 渲染，样式在 `assets/css/extended/projects.css`。
+- `content/projects/_index.*.md` 的 `cascade` 将子页面设为只进入本地列表（`list: local`、`render: never`），因此没有可点开的详情页。
+
 ## 多语言
 
 - 默认中文在 `/`，英文在 `/en/`。

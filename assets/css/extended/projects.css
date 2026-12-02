@@ -1,0 +1,47 @@
+/* 项目页：平铺列表，不进入详情页 */
+.project-list {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.project-item {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.project-item:first-child {
+  padding-top: 0;
+}
+
+.project-item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.project-title {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.project-title a {
+  color: var(--primary);
+}
+
+.project-title a:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+.project-link-mark {
+  margin-left: 0.35rem;
+  color: var(--secondary);
+  font-size: 0.8em;
+}
+
+.project-summary {
+  margin: 0.4rem 0 0;
+  color: var(--secondary);
+  line-height: 1.6;
+}
