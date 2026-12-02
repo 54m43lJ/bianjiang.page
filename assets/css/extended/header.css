@@ -1,12 +1,16 @@
-/* 头部布局：站名与社交链接在左，主题/语言与导航在右 */
+/* 头部布局：站名、社交链接、切换按钮在左，导航在右 */
 .header-left,
 .header-right {
   display: flex;
   align-items: center;
 }
 
+.header-left {
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
 .header-right {
-  gap: 1.5rem;
   flex-wrap: wrap;
 }
 

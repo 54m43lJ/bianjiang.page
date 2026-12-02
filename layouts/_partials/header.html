@@ -8,9 +8,7 @@
                 {{- end }}
                 {{- partial "social_icons.html" -}}
             </div>
-        </div>
 
-        <div class="header-right">
             <div class="logo-switches">
                 {{- if (not site.Params.disableThemeToggle) }}
                 <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
@@ -57,7 +55,9 @@
                     {{- end }}
                 {{- end }}
             </div>
+        </div>
 
+        <div class="header-right">
             {{- $page_url := .Permalink | absLangURL }}
             <ul id="menu" class="menu">
                 {{- range site.Menus.main }}
