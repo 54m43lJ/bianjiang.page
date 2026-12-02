@@ -69,7 +69,7 @@ languages:
           url: "posts"
           weight: 30
     params:
-      description: "A personal website with CV, projects, and blog posts."
+      description: "CV, projects, and blog posts."
       author: "Bian Jiang"
 
 params:
@@ -87,7 +87,7 @@ params:
       url: "https://github.com/54m43lJ"
     - name: "email"
       title: "Email"
-      url: "mailto:you@example.com"
+      url: "mailto:jib38@qq.com"
 
 markup:
   highlight:

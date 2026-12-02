@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <g fill="none" stroke="#111111" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 纵轴 + 箭头 -->
+    <path d="M150 740 L150 150"/>
+    <path d="M115 211 L150 150 L185 211"/>
+    <!-- 横轴 + 箭头 -->
+    <path d="M150 740 L1460 740"/>
+    <path d="M1399 705 L1460 740 L1399 775"/>
+
+    <!-- 四个互不相连、底部贴着横轴的圆润波峰 -->
+    <path d="M240 740 C282 487 396 487 430 740"/>
+    <path d="M530 740 C574 313 694 313 730 740"/>
+    <path d="M840 740 C884 420 1004 420 1040 740"/>
+    <path d="M1140 740 C1186 260 1312 260 1350 740"/>
+  </g>
+</svg>

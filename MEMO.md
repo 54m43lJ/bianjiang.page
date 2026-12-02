@@ -8,7 +8,7 @@
 - **PaperMod v8.0-152**（git submodule，主题代码不复制进仓库）
 - **GitHub Actions + GitHub Pages**（自动构建与部署）
 - **Hugo 原生多语言**（中文 / 英文，无第三方 i18n 依赖）
-- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 约 50 行（头部布局、字号与背景）
+- 内容使用 Markdown；无 Node/npm、无数据库；自定义 CSS 约 85 行（头部、背景与图片）
 
 ## 本地预览
 
@@ -36,18 +36,28 @@ hugo server
 | 顶部导航布局 | `layouts/_partials/header.html` |
 | CV（首页） | `content/_index.zh.md` / `content/_index.en.md` |
 | 项目 | `content/projects/*.zh.md` / `*.en.md` |
-| 博客文章 | `content/posts/*.zh.md` / `*.en.md` |
+| 博客文章 | `content/posts/<slug>/index.zh.md` / `index.en.md` |
 
 ## 多语言
 
 - 默认中文在 `/`，英文在 `/en/`。
 - 首页就是 CV；旧的 `/cv/` 会重定向到首页。
 - 每个页面用同名文件成对维护，例如 `_index.zh.md` 与 `_index.en.md`；Hugo 会自动把它们识别为同一页面的翻译。
+- 博客文章使用 page bundle：一篇文章一个目录，正文为 `index.zh.md` / `index.en.md`，图片放在同目录。
 - 新增文章时同时创建 `.zh.md` 和 `.en.md`；如果暂时没有译文，语言按钮会回退到对方语言首页。
 - 顶部语言按钮由 PaperMod 生成；`layouts/_partials/extend_footer.html` 会让它跳到当前页面的对应译文。
 - 菜单和站点标题在 `config/_default/hugo.yaml` 的 `languages` 下配置；界面文案使用主题自带的 `zh.yaml` / `en.yaml`。
 
-新建文章时，在 `content/posts/` 下添加 Markdown 文件（建议同时创建 `.zh.md` 和 `.en.md`），例如 `example.zh.md`：
+新建文章时，建议使用 page bundle：
+
+```text
+content/posts/my-post/
+  index.zh.md
+  index.en.md
+  image.webp
+```
+
+正文示例：
 
 ```markdown
 ---
@@ -57,7 +67,11 @@ summary: "文章摘要"
 ---
 
 正文。
+
+{{< figure src="image.webp" alt="图片说明" caption="图注" >}}
 ```
+
+正文图片默认最大宽度 560px，不会铺满整页。
 
 ## 部署
 

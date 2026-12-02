@@ -11,3 +11,29 @@ body {
 .post-tags {
   display: none;
 }
+
+/* 正文图片不铺满整页，统一限制宽度并居中 */
+.md-content img {
+  display: block;
+  max-width: min(100%, 560px);
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 8px;
+}
+
+.md-content .post-figure {
+  max-width: 560px;
+  margin: 1.5rem auto;
+}
+
+.md-content .post-figure img {
+  width: 100%;
+  margin: 0;
+}
+
+.md-content .post-figure figcaption {
+  margin-top: 0.5rem;
+  color: var(--secondary);
+  font-size: 0.85rem;
+  text-align: center;
+}

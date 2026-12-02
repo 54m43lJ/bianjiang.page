@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <g fill="none" stroke="#111111" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 纵轴 + 箭头 -->
+    <path d="M150 740 L150 150"/>
+    <path d="M115 211 L150 150 L185 211"/>
+    <!-- 横轴 + 箭头 -->
+    <path d="M150 740 L1460 740"/>
+    <path d="M1399 705 L1460 740 L1399 775"/>
+    <!-- 水平线：左端贴着纵轴 -->
+    <path d="M150 537 L1380 537"/>
+  </g>
+</svg>

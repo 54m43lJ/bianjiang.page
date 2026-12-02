@@ -1,0 +1,14 @@
+{{- $src := .Get "src" -}}
+{{- $res := .Page.Resources.GetMatch $src -}}
+{{- $url := "" -}}
+{{- with $res -}}
+  {{- $url = .RelPermalink -}}
+{{- else -}}
+  {{- $url = $src | relURL -}}
+{{- end -}}
+<figure class="post-figure">
+  <img src="{{ $url }}" alt="{{ .Get "alt" | default "" }}" loading="lazy" decoding="async">
+  {{- with .Get "caption" }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>
