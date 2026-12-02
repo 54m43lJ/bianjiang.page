@@ -29,6 +29,7 @@
   width: 5.625rem;
   font-size: 30px;
   white-space: nowrap;
+  justify-content: center;
 }
 
 html[lang="en"] .logo > a {
@@ -55,8 +56,20 @@ html[lang="en"] .logo > a {
 }
 
 /* 导航项宽度固定，中英文切换时不左右移动 */
+#menu {
+  align-items: center;
+}
+
 #menu li {
+  display: flex;
   justify-content: center;
+}
+
+#menu a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
 }
 
 #menu .menu-cv {
