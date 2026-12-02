@@ -26,6 +26,12 @@
   font-size: 26px;
 }
 
+.logo > a {
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+  text-decoration-thickness: 2px;
+}
+
 /* 社交与切换按钮保持小尺寸 */
 .logo .social-icons a svg,
 #theme-toggle svg {
