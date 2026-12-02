@@ -18,7 +18,7 @@ cd bianjiang.page
 hugo server
 ```
 
-打开 <http://localhost:1313/>。
+打开 <http://localhost:1313/bianjiang.page/>。
 
 ## 修改内容
 
