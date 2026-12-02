@@ -11,9 +11,9 @@ enableEmoji: true
 buildDrafts: false
 buildFuture: false
 buildExpired: false
-disableKinds: ["taxonomy", "term", "rss"]
+disableKinds: ["rss"]
 
-# 首页“最新文章”使用的 section
+# 文章“上一篇/下一篇”使用的 section
 mainsections: ["posts"]
 
 pagination:
@@ -46,7 +46,6 @@ languages:
           url: "posts"
           weight: 30
     params:
-      title: "边江"
       description: "个人简历、项目与博客。"
       author: "边江"
 
@@ -70,23 +69,17 @@ languages:
           url: "posts"
           weight: 30
     params:
-      title: "Bian Jiang"
       description: "A personal website with CV, projects, and blog posts."
       author: "Bian Jiang"
 
 params:
   env: "production"
   defaultTheme: "auto"
-  disableLangToggle: false
   displayFullLangName: true
   ShowReadingTime: true
-  ShowWordCount: false
-  ShowShareButtons: false
   ShowPostNavLinks: true
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
-  ShowToc: false
-  UseHugoToc: true
 
   socialIcons:
     - name: "github"
@@ -96,12 +89,6 @@ params:
       title: "Email"
       url: "mailto:you@example.com"
 
-  assets:
-    disableHLJS: true
-
 markup:
-  goldmark:
-    renderer:
-      unsafe: true
   highlight:
     noClasses: false
